@@ -49,4 +49,4 @@ Changes go through a pull request to `main` and CI verification. Releases are tr
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MITNC-1.0 License](LICENSE) (`LicenseRef-MITNC-1.0`).
