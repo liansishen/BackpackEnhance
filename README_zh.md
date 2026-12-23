@@ -49,4 +49,4 @@ Release 附件提供可直接安装的 Modernity 适配包 ZIP，默认材质由
 
 ## 许可证
 
-本项目采用 [MIT 许可证](LICENSE)。
+本项目采用 [MITNC-1.0 许可证](LICENSE)（`LicenseRef-MITNC-1.0`）。
